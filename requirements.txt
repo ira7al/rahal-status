@@ -1,0 +1,1 @@
+# No third-party dependencies: the status page uses the Python standard library only.
